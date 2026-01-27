@@ -1,0 +1,46 @@
+[
+  {
+    "username": "sanjana",
+    "Email": "sanjana@gmail.com",
+    "password": "sanjana123",
+    "gender": "female",
+    "age": 22,
+    "id": 1
+  },
+
+  {
+    "fullname": "sanjana",
+    "email": "Sanjana@gmail.com",
+    "password": "12345"
+  },
+
+  {
+    "fullname": "Sanjana",
+    "email": "Sanjana@gmail.com",
+    "password": "12345"
+  },
+
+  {
+    "fullname": "Sanjana",
+    "email": "Sanjana@gmail.com",
+    "password": "12345"
+  },
+
+  {
+    "fullname": "Sanjana",
+    "email": "Sanjana@gmail.com",
+    "password": "12345"
+  },
+
+  {
+    "fullname": "Sanjana",
+    "email": "Sanjana@gmail.com",
+    "password": "12345"
+  },
+  
+  {
+    "fullname": "Sanjana",
+    "email": "Sanjana@gmail.com",
+    "password": "12345"
+  }
+]

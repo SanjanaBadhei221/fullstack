@@ -1,7 +1,19 @@
 
 
-require("dotenv").config()
 
+
+
+
+
+
+
+
+
+
+
+
+
+require("dotenv").config()
 const express=require("express")
 const cors=require("cors")
 const connectDB = require("./config/db")
@@ -75,68 +87,6 @@ app.post("/login",async (req,res) => {
 
 
 
-
-
-
-
-
-
-
-//!update user
-app.put("/update/:id", async (req, res) => {
-  try {
-    const { id } = req.params;
-
-    const updatedUser = await UserModel.findByIdAndUpdate(
-      id,
-      req.body,
-      { new: true }
-    );
-
-    if (!updatedUser) {
-      return res.status(404).json({ message: "User not found" });
-    }
-
-    res.status(200).json({
-      message: "User updated successfully",
-      data: updatedUser,
-    });
-  } catch (error) {
-    res.status(500).json({ message: "Internal server error. please try again" });
-  }
-});
-
-
-
-
-
-//!delete user
-app.delete("/delete/:id", async (req, res) => {
-  try {
-    const { id } = req.params;
-
-    const deletedUser = await UserModel.findByIdAndDelete(id);
-
-    if (!deletedUser) {
-      return res.status(404).json({ message: "User not found" });
-    }
-
-    res.status(200).json({
-      message: "User deleted successfully",
-    });
-  } catch (error) {
-    res.status(500).json({ message: "Internal server error. please try again" });
-  }
-});
-
-
-
-
-// console.log(process.env.);
-
 app.listen(process.env.PORT,()=>{
-    console.log(`http localhost:${PORT}`)
+    console.log(`http localhost:${process.env.PORT}`)
 })
-
-
-``
